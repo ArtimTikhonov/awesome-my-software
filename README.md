@@ -4,17 +4,17 @@
 
 **Личная коллекция приложений для работы, творчества и повседневных задач.**
 
-![Приложений: 28](https://img.shields.io/badge/приложений-28-6366f1?style=for-the-badge) ![Категорий: 5](https://img.shields.io/badge/категорий-5-0ea5e9?style=for-the-badge) ![Язык: русский](https://img.shields.io/badge/язык-русский-10b981?style=for-the-badge)
+![Приложений: 36](https://img.shields.io/badge/приложений-36-6366f1?style=for-the-badge) ![Категорий: 5](https://img.shields.io/badge/категорий-5-0ea5e9?style=for-the-badge) ![Язык: русский](https://img.shields.io/badge/язык-русский-10b981?style=for-the-badge)
 
 </div>
 
 ## 🧭 Оглавление
 
-- [Разработка и DevOps](#разработка-и-devops) — 12
-- [Системные утилиты](#системные-утилиты) — 8
+- [Разработка и DevOps](#разработка-и-devops) — 16
+- [Системные утилиты](#системные-утилиты) — 9
 - [Документы и информация](#документы-и-информация) — 3
-- [Интернет и сеть](#интернет-и-сеть) — 4
-- [Мультимедиа](#мультимедиа) — 1
+- [Интернет и сеть](#интернет-и-сеть) — 5
+- [Мультимедиа](#мультимедиа) — 3
 
 > Все ссылки ведут на официальные сайты или репозитории проектов. Значки показаны там, где они доступны.
 
@@ -37,7 +37,10 @@
 | [**Kafbat UI**](https://github.com/kafbat/kafka-ui) | Веб-интерфейс для просмотра и администрирования кластеров Apache Kafka. |
 | [**DevToys**](https://devtoys.app/) | Набор небольших инструментов для повседневных задач разработчика. |
 | <img src="https://cdn.simpleicons.org/diagramsdotnet" width="20" height="20" alt="" /> [**Draw.io**](https://www.drawio.com/) | Редактор блок-схем, диаграмм и архитектурных схем. |
-
+| [**GoLand**](https://www.jetbrains.com/go/) | Среда разработки для языка Go. |
+| [**OpenCode**](https://opencode.ai/) | ИИ-агент для работы с кодом в терминале и настольном приложении. |
+| [**MobaXterm**](https://mobaxterm.mobatek.net/) | Терминал для Windows с инструментами удалённых подключений, включая SSH. |
+| [**Notepad++**](https://notepad-plus-plus.org/) | Текстовый редактор для Windows с подсветкой синтаксиса и расширениями. |
 
 ## Системные утилиты
 
@@ -51,7 +54,7 @@
 | <img src="https://cdn.simpleicons.org/rustdesk" width="20" height="20" alt="" /> [**RustDesk**](https://rustdesk.com/) | Программа для удалённого доступа и управления компьютером. |
 | <img src="https://cdn.simpleicons.org/sharex" width="20" height="20" alt="" /> [**ShareX**](https://getsharex.com/) | Создание снимков и записей экрана с инструментами обработки и отправки. |
 | <img src="https://cdn.simpleicons.org/localsend" width="20" height="20" alt="" /> [**LocalSend**](https://localsend.org/) | Передача файлов и сообщений между устройствами в локальной сети. |
-
+| [**VirtualBox**](https://www.virtualbox.org/) | Программа для создания и запуска виртуальных машин. |
 
 ## Документы и информация
 
@@ -70,10 +73,12 @@
 | [**AmneziaVPN**](https://amnezia.org/) | VPN-клиент для подключения к собственному серверу и поддерживаемым сервисам. |
 | [**AB Download Manager**](https://abdownloadmanager.com/) | Менеджер загрузок с очередью и поддержкой возобновления скачивания. |
 | <img src="https://cdn.simpleicons.org/syncthing" width="20" height="20" alt="" /> [**Syncthing**](https://syncthing.net/) | Синхронизация файлов напрямую между устройствами. |
-
+| [**Thunderbird**](https://www.thunderbird.net/) | Почтовый клиент для писем, календарей и контактов. |
 
 ## Мультимедиа
 
 | Программа | Для чего нужна |
 | :--- | :--- |
 | [**Screenbox**](https://github.com/rocksdanister/screenbox) | Медиаплеер для Windows на базе VLC. |
+| [**OBS Studio**](https://obsproject.com/) | Запись экрана и видеотрансляции с настройкой сцен и источников. |
+| [**Wallpaper Engine**](https://www.wallpaperengine.io/) | Анимированные и интерактивные обои для рабочего стола. |
