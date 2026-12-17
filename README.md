@@ -1,0 +1,79 @@
+<div align="center">
+
+# ✨ Мой набор программ
+
+**Личная коллекция приложений для работы, творчества и повседневных задач.**
+
+![Приложений: 28](https://img.shields.io/badge/приложений-28-6366f1?style=for-the-badge) ![Категорий: 5](https://img.shields.io/badge/категорий-5-0ea5e9?style=for-the-badge) ![Язык: русский](https://img.shields.io/badge/язык-русский-10b981?style=for-the-badge)
+
+</div>
+
+## 🧭 Оглавление
+
+- [Разработка и DevOps](#разработка-и-devops) — 12
+- [Системные утилиты](#системные-утилиты) — 8
+- [Документы и информация](#документы-и-информация) — 3
+- [Интернет и сеть](#интернет-и-сеть) — 4
+- [Мультимедиа](#мультимедиа) — 1
+
+> Все ссылки ведут на официальные сайты или репозитории проектов. Значки показаны там, где они доступны.
+
+---
+
+
+## Разработка и DevOps
+
+| Программа | Для чего нужна |
+| :--- | :--- |
+| <img src="https://cdn.simpleicons.org/intellijidea" width="20" height="20" alt="" /> [**IntelliJ IDEA**](https://www.jetbrains.com/idea/) | Среда разработки для Java, Kotlin и других языков. |
+| <img src="https://cdn.simpleicons.org/datagrip" width="20" height="20" alt="" /> [**DataGrip**](https://www.jetbrains.com/datagrip/) | Среда для работы с базами данных и SQL. |
+| [**Visual Studio Code**](https://code.visualstudio.com/) | Редактор кода с расширениями, отладкой и встроенным терминалом. |
+| <img src="https://cdn.simpleicons.org/bruno" width="20" height="20" alt="" /> [**Bruno**](https://www.usebruno.com/) | Клиент для создания и тестирования API-запросов. |
+| <img src="https://cdn.simpleicons.org/podman" width="20" height="20" alt="" /> [**Podman Desktop**](https://podman-desktop.io/) | Графическое управление контейнерами и образами. |
+| [**Freelens**](https://github.com/freelensapp/freelens) | Настольный интерфейс для управления кластерами Kubernetes. |
+| [**Tiny RDM**](https://redis.tinycraft.cc/) | Лёгкий графический клиент для работы с Redis. |
+| [**SourceGit**](https://github.com/sourcegit-org/sourcegit) | Графический клиент Git для управления репозиториями и историей изменений. |
+| [**Tabby**](https://tabby.sh/) | Настраиваемый терминал с поддержкой локальных оболочек, SSH и последовательных подключений. |
+| [**Kafbat UI**](https://github.com/kafbat/kafka-ui) | Веб-интерфейс для просмотра и администрирования кластеров Apache Kafka. |
+| [**DevToys**](https://devtoys.app/) | Набор небольших инструментов для повседневных задач разработчика. |
+| <img src="https://cdn.simpleicons.org/diagramsdotnet" width="20" height="20" alt="" /> [**Draw.io**](https://www.drawio.com/) | Редактор блок-схем, диаграмм и архитектурных схем. |
+
+
+## Системные утилиты
+
+| Программа | Для чего нужна |
+| :--- | :--- |
+| [**PowerToys**](https://github.com/microsoft/PowerToys) | Набор утилит для настройки и повышения удобства работы в Windows. |
+| [**Windhawk**](https://windhawk.net/) | Платформа для настройки поведения и внешнего вида программ Windows. |
+| [**NanaZip**](https://github.com/M2Team/NanaZip) | Архиватор для Windows с современным интерфейсом. |
+| [**QuickLook**](https://github.com/QL-Win/QuickLook) | Быстрый предварительный просмотр файлов в Windows по нажатию пробела. |
+| [**UniGetUI**](https://github.com/Devolutions/UniGetUI) | Графический интерфейс для установки и обновления программ через менеджеры пакетов. |
+| <img src="https://cdn.simpleicons.org/rustdesk" width="20" height="20" alt="" /> [**RustDesk**](https://rustdesk.com/) | Программа для удалённого доступа и управления компьютером. |
+| <img src="https://cdn.simpleicons.org/sharex" width="20" height="20" alt="" /> [**ShareX**](https://getsharex.com/) | Создание снимков и записей экрана с инструментами обработки и отправки. |
+| <img src="https://cdn.simpleicons.org/localsend" width="20" height="20" alt="" /> [**LocalSend**](https://localsend.org/) | Передача файлов и сообщений между устройствами в локальной сети. |
+
+
+## Документы и информация
+
+| Программа | Для чего нужна |
+| :--- | :--- |
+| <img src="https://cdn.simpleicons.org/obsidian" width="20" height="20" alt="" /> [**Obsidian**](https://obsidian.md/) | Заметки в Markdown со связями между записями и расширениями. |
+| [**Fluent Reader**](https://github.com/yang991178/fluent-reader) | Приложение для чтения RSS-лент и новостных подписок. |
+| [**Stirling PDF**](https://www.stirling.com/) | Инструменты для просмотра, объединения, преобразования и обработки PDF. |
+
+
+## Интернет и сеть
+
+| Программа | Для чего нужна |
+| :--- | :--- |
+| <img src="https://cdn.simpleicons.org/zenbrowser" width="20" height="20" alt="" /> [**Zen Browser**](https://zen-browser.app/) | Браузер с настраиваемым интерфейсом и инструментами организации вкладок. |
+| [**AmneziaVPN**](https://amnezia.org/) | VPN-клиент для подключения к собственному серверу и поддерживаемым сервисам. |
+| [**AB Download Manager**](https://abdownloadmanager.com/) | Менеджер загрузок с очередью и поддержкой возобновления скачивания. |
+| <img src="https://cdn.simpleicons.org/syncthing" width="20" height="20" alt="" /> [**Syncthing**](https://syncthing.net/) | Синхронизация файлов напрямую между устройствами. |
+
+
+## Мультимедиа
+
+| Программа | Для чего нужна |
+| :--- | :--- |
+| [**Screenbox**](https://github.com/rocksdanister/screenbox) | Медиаплеер для Windows на базе VLC. |
