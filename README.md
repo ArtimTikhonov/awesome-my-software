@@ -4,14 +4,14 @@
 
 **Личная коллекция приложений для работы, творчества и повседневных задач.**
 
-![Приложений: 36](https://img.shields.io/badge/приложений-36-6366f1?style=for-the-badge) ![Категорий: 5](https://img.shields.io/badge/категорий-5-0ea5e9?style=for-the-badge) ![Язык: русский](https://img.shields.io/badge/язык-русский-10b981?style=for-the-badge)
+![Приложений: 37](https://img.shields.io/badge/приложений-37-6366f1?style=for-the-badge) ![Категорий: 5](https://img.shields.io/badge/категорий-5-0ea5e9?style=for-the-badge) ![Язык: русский](https://img.shields.io/badge/язык-русский-10b981?style=for-the-badge)
 
 </div>
 
 ## 🧭 Оглавление
 
 - [Разработка и DevOps](#разработка-и-devops) — 16
-- [Системные утилиты](#системные-утилиты) — 9
+- [Системные утилиты](#системные-утилиты) — 10
 - [Документы и информация](#документы-и-информация) — 3
 - [Интернет и сеть](#интернет-и-сеть) — 5
 - [Мультимедиа](#мультимедиа) — 3
@@ -55,6 +55,7 @@
 | <img src="https://cdn.simpleicons.org/sharex" width="20" height="20" alt="" /> [**ShareX**](https://getsharex.com/) | Создание снимков и записей экрана с инструментами обработки и отправки. |
 | <img src="https://cdn.simpleicons.org/localsend" width="20" height="20" alt="" /> [**LocalSend**](https://localsend.org/) | Передача файлов и сообщений между устройствами в локальной сети. |
 | [**VirtualBox**](https://www.virtualbox.org/) | Программа для создания и запуска виртуальных машин. |
+| [**Twinkle Tray**](https://twinkletray.com/) | Регулировка яркости совместимых мониторов из области уведомлений Windows. |
 
 ## Документы и информация
 
