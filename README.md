@@ -4,17 +4,17 @@
 
 **Личная коллекция приложений для работы, творчества и повседневных задач.**
 
-![Приложений: 42](https://img.shields.io/badge/приложений-42-6366f1?style=for-the-badge) ![Категорий: 5](https://img.shields.io/badge/категорий-5-0ea5e9?style=for-the-badge) ![Язык: русский](https://img.shields.io/badge/язык-русский-10b981?style=for-the-badge)
+![Приложений: 44](https://img.shields.io/badge/приложений-44-6366f1?style=for-the-badge) ![Категорий: 5](https://img.shields.io/badge/категорий-5-0ea5e9?style=for-the-badge) ![Язык: русский](https://img.shields.io/badge/язык-русский-10b981?style=for-the-badge)
 
 </div>
 
 ## 🧭 Оглавление
 
-- [Разработка и DevOps](#разработка-и-devops) — 15
+- [Разработка и DevOps](#разработка-и-devops) — 16
 - [Системные утилиты](#системные-утилиты) — 13
 - [Документы и информация](#документы-и-информация) — 3
 - [Интернет и сеть](#интернет-и-сеть) — 6
-- [Мультимедиа](#мультимедиа) — 5
+- [Мультимедиа](#мультимедиа) — 6
 
 > Все ссылки ведут на официальные сайты или репозитории проектов.
 
@@ -38,6 +38,7 @@
 | <img src="icons/draw-io.png" width="20" height="20" alt="" /> [**Draw.io**](https://www.drawio.com/) | Редактор блок-схем, диаграмм и архитектурных схем. |
 | <img src="icons/goland.png" width="20" height="20" alt="" /> [**GoLand**](https://www.jetbrains.com/go/) | Среда разработки для языка Go. |
 | <img src="icons/opencode.png" width="20" height="20" alt="" /> [**OpenCode**](https://opencode.ai/) | ИИ-агент для работы с кодом в терминале и настольном приложении. |
+| <img src="icons/strata.png" width="20" height="20" alt="" /> [**Strata**](https://github.com/Niko1221/Strata) | Локальный запуск ИИ-моделей для общения, программирования и работы с изображениями. |
 | <img src="icons/mobaxterm.png" width="20" height="20" alt="" /> [**MobaXterm**](https://mobaxterm.mobatek.net/) | Терминал для Windows с инструментами удалённых подключений, включая SSH. |
 | <img src="icons/notepad-plus-plus.png" width="20" height="20" alt="" /> [**Notepad++**](https://notepad-plus-plus.org/) | Текстовый редактор для Windows с подсветкой синтаксиса и расширениями. |
 
@@ -84,6 +85,7 @@
 | Программа | Для чего нужна |
 | :--- | :--- |
 | <img src="icons/screenbox.png" width="20" height="20" alt="" /> [**Screenbox**](https://github.com/rocksdanister/screenbox) | Медиаплеер для Windows на базе VLC. |
+| <img src="icons/picview.png" width="20" height="20" alt="" /> [**PicView**](https://picview.org/) | Просмотр изображений в разных форматах, включая анимированные WebP и GIF. |
 | <img src="icons/streamtube.png" width="20" height="20" alt="" /> [**StreamTube**](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | Клиент YouTube с поддержкой SponsorBlock для пропуска рекламных вставок. |
 | <img src="icons/obs-studio.png" width="20" height="20" alt="" /> [**OBS Studio**](https://obsproject.com/) | Запись экрана и видеотрансляции с настройкой сцен и источников. |
 | <img src="icons/lampa.png" width="20" height="20" alt="" /> [**Lampa**](https://github.com/yumata/lampa) | Каталог фильмов и сериалов с описаниями, рейтингами и трейлерами. |
