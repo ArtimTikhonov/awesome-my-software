@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246">
+  <title>Мой набор программ</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".15">
+      <stop stop-color="#101831"/><stop offset=".45" stop-color="#212354"/>
+      <stop offset=".8" stop-color="#7555a8"/><stop offset="1" stop-color="#e78294"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffb876"/><stop offset="1" stop-color="#ff9286" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff8c6"/><stop offset="1" stop-color="#ffa280"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="246" rx="20"/></clipPath>
+    <path id="star" d="M0 -6L1 -1 6 0 1 1 0 6 -1 1 -6 0 -1 -1Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="246" fill="url(#sky)"/>
+    <ellipse cx="976" cy="155" rx="320" ry="210" fill="url(#glow)"/>
+    <circle cx="976" cy="122" r="73" fill="url(#sun)"/>
+    <g fill="#fff4e2">
+      <use href="#star" x="734" y="57"/><use href="#star" x="1082" y="39"/>
+      <use href="#star" x="845" y="88"/><use href="#star" x="518" y="40"/>
+      <circle cx="675" cy="29" r="2"/><circle cx="792" cy="103" r="2"/>
+      <circle cx="869" cy="32" r="2"/><circle cx="618" cy="75" r="1.5"/>
+      <circle cx="1109" cy="70" r="1.5"/><circle cx="790" cy="25" r="1.5"/>
+    </g>
+    <path fill="#83549b" d="M620 232L778 137 811 149 870 109 969 168 1055 112 1087 119 1200 54V246H620Z"/>
+    <path fill="#52438a" d="M430 246L702 183 759 190 920 135 1005 173 1106 110 1200 141V246Z"/>
+    <path fill="#363370" d="M0 228L225 196 481 221 699 151 803 176 941 210 1104 157 1200 106V246H0Z"/>
+    <path fill="#20204c" d="M0 204L278 238 483 219 624 192 771 214 852 188 990 223 1200 148V246H0Z"/>
+    <path fill="#111832" d="M0 229L310 246H1200V179L1084 201 970 236 731 223 633 237 422 226 240 237 79 217Z"/>
+    <g font-family="DejaVu Sans, sans-serif" font-weight="bold">
+      <text x="56" y="81" fill="#a7eced" font-size="19" letter-spacing="3">~/ AWESOME-MY-SOFTWARE</text>
+      <text x="52" y="154" fill="#fff" font-size="51">Мой набор программ</text>
+    </g>
+  </g>
+</svg>

@@ -1,27 +1,24 @@
+<a name="top"></a>
+
 <div align="center">
 
-# ✨ Мой набор программ
-
-**Личная коллекция приложений для работы, творчества и повседневных задач.**
-
-![Приложений: 44](https://img.shields.io/badge/приложений-44-6366f1?style=for-the-badge) ![Категорий: 5](https://img.shields.io/badge/категорий-5-0ea5e9?style=for-the-badge) ![Язык: русский](https://img.shields.io/badge/язык-русский-10b981?style=for-the-badge)
+**Русский**　·　[English](README.en.md)
 
 </div>
 
-## 🧭 Оглавление
+# ![Мой набор программ](assets/header-ru.svg)
 
-- [Разработка и DevOps](#разработка-и-devops) — 16
-- [Системные утилиты](#системные-утилиты) — 13
-- [Документы и информация](#документы-и-информация) — 3
-- [Интернет и сеть](#интернет-и-сеть) — 6
-- [Мультимедиа](#мультимедиа) — 6
+<div align="center">
 
-> Все ссылки ведут на официальные сайты или репозитории проектов.
+Моя подборка для работы, творчества и повседневных задач · **44 приложения** · **5 категорий**
 
----
+[Разработка](#dev) <sup>16</sup>　·　[Утилиты](#tools) <sup>13</sup>　·　[Документы](#docs) <sup>3</sup>　·　[Сеть](#network) <sup>6</sup>　·　[Мультимедиа](#media) <sup>6</sup>
 
+</div>
 
-## Разработка и DevOps
+<a name="dev"></a>
+
+## 🛠️ Разработка и DevOps
 
 | Программа | Для чего нужна |
 | :--- | :--- |
@@ -42,7 +39,11 @@
 | <img src="icons/mobaxterm.png" width="20" height="20" alt="" /> [**MobaXterm**](https://mobaxterm.mobatek.net/) | Терминал для Windows с инструментами удалённых подключений, включая SSH. |
 | <img src="icons/notepad-plus-plus.png" width="20" height="20" alt="" /> [**Notepad++**](https://notepad-plus-plus.org/) | Текстовый редактор для Windows с подсветкой синтаксиса и расширениями. |
 
-## Системные утилиты
+[↑ Наверх](#top)
+
+<a name="tools"></a>
+
+## ⚙️ Системные утилиты
 
 | Программа | Для чего нужна |
 | :--- | :--- |
@@ -60,7 +61,11 @@
 | <img src="icons/yaas.png" width="20" height="20" alt="" /> [**YAAS**](https://github.com/skrimix/yaas) | Установка приложений с компьютера на VR-гарнитуры Meta Quest и управление гарнитурами. |
 | <img src="icons/twinkle-tray.png" width="20" height="20" alt="" /> [**Twinkle Tray**](https://twinkletray.com/) | Регулировка яркости совместимых мониторов из области уведомлений Windows. |
 
-## Документы и информация
+[↑ Наверх](#top)
+
+<a name="docs"></a>
+
+## 📚 Документы и информация
 
 | Программа | Для чего нужна |
 | :--- | :--- |
@@ -68,8 +73,11 @@
 | <img src="icons/fluent-reader.png" width="20" height="20" alt="" /> [**Fluent Reader**](https://github.com/yang991178/fluent-reader) | Приложение для чтения RSS-лент и новостных подписок. |
 | <img src="icons/stirling-pdf.png" width="20" height="20" alt="" /> [**Stirling PDF**](https://www.stirling.com/) | Инструменты для просмотра, объединения, преобразования и обработки PDF. |
 
+[↑ Наверх](#top)
 
-## Интернет и сеть
+<a name="network"></a>
+
+## 🌐 Интернет и сеть
 
 | Программа | Для чего нужна |
 | :--- | :--- |
@@ -80,7 +88,11 @@
 | <img src="icons/thunderbird.png" width="20" height="20" alt="" /> [**Thunderbird**](https://www.thunderbird.net/) | Почтовый клиент для писем, календарей и контактов. |
 | <img src="icons/serein.png" width="20" height="20" alt="" /> [**Serein**](https://github.com/ViceVerse-cz/Serein) | Лёгкий неофициальный клиент Discord. |
 
-## Мультимедиа
+[↑ Наверх](#top)
+
+<a name="media"></a>
+
+## 🎬 Мультимедиа
 
 | Программа | Для чего нужна |
 | :--- | :--- |
@@ -90,3 +102,9 @@
 | <img src="icons/obs-studio.png" width="20" height="20" alt="" /> [**OBS Studio**](https://obsproject.com/) | Запись экрана и видеотрансляции с настройкой сцен и источников. |
 | <img src="icons/lampa.png" width="20" height="20" alt="" /> [**Lampa**](https://github.com/yumata/lampa) | Каталог фильмов и сериалов с описаниями, рейтингами и трейлерами. |
 | <img src="icons/wallpaper-engine.png" width="20" height="20" alt="" /> [**Wallpaper Engine**](https://www.wallpaperengine.io/) | Анимированные и интерактивные обои для рабочего стола. |
+
+[↑ Наверх](#top)
+
+---
+
+Названия приложений ведут на официальные сайты или в репозитории проектов.
