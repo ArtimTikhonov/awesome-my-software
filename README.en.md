@@ -10,9 +10,9 @@
 
 <div align="center">
 
-My picks for work, creative projects and everyday tasks · **44 apps** · **5 categories**
+My picks for work, creative projects and everyday tasks · **45 apps** · **5 categories**
 
-[Development](#dev) <sup>16</sup>　·　[Utilities](#tools) <sup>13</sup>　·　[Documents](#docs) <sup>3</sup>　·　[Network](#network) <sup>6</sup>　·　[Multimedia](#media) <sup>6</sup>
+[Development](#dev) <sup>16</sup>　·　[Utilities](#tools) <sup>13</sup>　·　[Documents](#docs) <sup>3</sup>　·　[Network](#network) <sup>7</sup>　·　[Multimedia](#media) <sup>6</sup>
 
 </div>
 
@@ -83,6 +83,7 @@ My picks for work, creative projects and everyday tasks · **44 apps** · **5 ca
 | :--- | :--- |
 | <img src="icons/zen-browser.png" width="20" height="20" alt="" /> [**Zen Browser**](https://zen-browser.app/) | Customizable browser with tools for organizing tabs. |
 | <img src="icons/amneziavpn.png" width="20" height="20" alt="" /> [**AmneziaVPN**](https://amnezia.org/) | VPN client for self-hosted servers and supported services. |
+| <img src="icons/zapret.png" width="20" height="20" alt="" /> [**zapret**](https://github.com/bol-van/zapret) | Tool for bypassing network restrictions based on deep packet inspection (DPI). |
 | <img src="icons/ab-download-manager.png" width="20" height="20" alt="" /> [**AB Download Manager**](https://abdownloadmanager.com/) | Download manager with a queue and support for resuming downloads. |
 | <img src="icons/syncthing.png" width="20" height="20" alt="" /> [**Syncthing**](https://syncthing.net/) | Syncs files directly between devices. |
 | <img src="icons/thunderbird.png" width="20" height="20" alt="" /> [**Thunderbird**](https://www.thunderbird.net/) | Email client with calendars and contacts. |

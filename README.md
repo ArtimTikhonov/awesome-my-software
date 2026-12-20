@@ -10,9 +10,9 @@
 
 <div align="center">
 
-Моя подборка для работы, творчества и повседневных задач · **44 приложения** · **5 категорий**
+Моя подборка для работы, творчества и повседневных задач · **45 приложений** · **5 категорий**
 
-[Разработка](#dev) <sup>16</sup>　·　[Утилиты](#tools) <sup>13</sup>　·　[Документы](#docs) <sup>3</sup>　·　[Сеть](#network) <sup>6</sup>　·　[Мультимедиа](#media) <sup>6</sup>
+[Разработка](#dev) <sup>16</sup>　·　[Утилиты](#tools) <sup>13</sup>　·　[Документы](#docs) <sup>3</sup>　·　[Сеть](#network) <sup>7</sup>　·　[Мультимедиа](#media) <sup>6</sup>
 
 </div>
 
@@ -83,6 +83,7 @@
 | :--- | :--- |
 | <img src="icons/zen-browser.png" width="20" height="20" alt="" /> [**Zen Browser**](https://zen-browser.app/) | Браузер с настраиваемым интерфейсом и инструментами организации вкладок. |
 | <img src="icons/amneziavpn.png" width="20" height="20" alt="" /> [**AmneziaVPN**](https://amnezia.org/) | VPN-клиент для подключения к собственному серверу и поддерживаемым сервисам. |
+| <img src="icons/zapret.png" width="20" height="20" alt="" /> [**zapret**](https://github.com/bol-van/zapret) | Утилита для обхода сетевых блокировок на основе глубокого анализа пакетов (DPI). |
 | <img src="icons/ab-download-manager.png" width="20" height="20" alt="" /> [**AB Download Manager**](https://abdownloadmanager.com/) | Менеджер загрузок с очередью и поддержкой возобновления скачивания. |
 | <img src="icons/syncthing.png" width="20" height="20" alt="" /> [**Syncthing**](https://syncthing.net/) | Синхронизация файлов напрямую между устройствами. |
 | <img src="icons/thunderbird.png" width="20" height="20" alt="" /> [**Thunderbird**](https://www.thunderbird.net/) | Почтовый клиент для писем, календарей и контактов. |
