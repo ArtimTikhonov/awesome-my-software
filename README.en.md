@@ -87,7 +87,7 @@ My picks for work, creative projects and everyday tasks · **45 apps** · **5 ca
 | <img src="icons/ab-download-manager.png" width="20" height="20" alt="" /> [**AB Download Manager**](https://abdownloadmanager.com/) | Download manager with a queue and support for resuming downloads. |
 | <img src="icons/syncthing.png" width="20" height="20" alt="" /> [**Syncthing**](https://syncthing.net/) | Syncs files directly between devices. |
 | <img src="icons/thunderbird.png" width="20" height="20" alt="" /> [**Thunderbird**](https://www.thunderbird.net/) | Email client with calendars and contacts. |
-| <img src="icons/serein.png" width="20" height="20" alt="" /> [**Serein**](https://github.com/ViceVerse-cz/Serein) | Lightweight unofficial Discord client. |
+| <img src="icons/discord.png" width="20" height="20" alt="" /> [**Discord**](https://discord.com/download) | Official Discord app for text, voice and video chat. |
 
 [↑ Back to top](#top)
 

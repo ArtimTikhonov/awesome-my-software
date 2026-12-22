@@ -87,7 +87,7 @@
 | <img src="icons/ab-download-manager.png" width="20" height="20" alt="" /> [**AB Download Manager**](https://abdownloadmanager.com/) | Менеджер загрузок с очередью и поддержкой возобновления скачивания. |
 | <img src="icons/syncthing.png" width="20" height="20" alt="" /> [**Syncthing**](https://syncthing.net/) | Синхронизация файлов напрямую между устройствами. |
 | <img src="icons/thunderbird.png" width="20" height="20" alt="" /> [**Thunderbird**](https://www.thunderbird.net/) | Почтовый клиент для писем, календарей и контактов. |
-| <img src="icons/serein.png" width="20" height="20" alt="" /> [**Serein**](https://github.com/ViceVerse-cz/Serein) | Лёгкий неофициальный клиент Discord. |
+| <img src="icons/discord.png" width="20" height="20" alt="" /> [**Discord**](https://discord.com/download) | Официальный клиент Discord для переписки, голосовых и видеочатов. |
 
 [↑ Наверх](#top)
 
